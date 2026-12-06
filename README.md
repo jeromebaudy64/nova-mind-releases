@@ -90,7 +90,7 @@ canal privé, et le mainteneur vous répondra avec un moyen de le transmettre.
 
 ## Conditions d'utilisation
 
-© 2026 Jérôme Baudy. Tous droits réservés.
+© 2026 Digital Novator. Tous droits réservés.
 
 Les binaires sont mis à disposition pour un **usage personnel**, tels quels et **sans aucune
 garantie**. NovaMind exécute des commandes, lit et écrit des fichiers et fait des requêtes réseau
