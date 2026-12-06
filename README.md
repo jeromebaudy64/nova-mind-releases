@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon.png" alt="Icône NovaMind" width="112" height="112">
+  <img src="assets/novamind.png" alt="Icône NovaMind" width="112" height="112">
 </p>
 
 <h1 align="center">NovaMind</h1>
